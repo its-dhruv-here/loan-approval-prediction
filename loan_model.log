@@ -1,0 +1,476 @@
+2026-02-16 14:48:59,484 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 14:48:59,487 - LoanModel - INFO - ✓ Dataset loaded from: test_loan_data.csv
+2026-02-16 14:48:59,487 - LoanModel - INFO - Dataset Shape: (100, 8)
+2026-02-16 14:48:59,487 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 14:48:59,487 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 14:48:59,488 - LoanModel - INFO - Target distribution: {0: 53, 1: 47}
+2026-02-16 14:48:59,488 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 14:48:59,489 - LoanModel - INFO - ✓ Dataset loaded from: test_loan_data.csv
+2026-02-16 14:48:59,489 - LoanModel - INFO - Dataset Shape: (100, 8)
+2026-02-16 14:48:59,489 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 14:48:59,489 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 14:48:59,489 - LoanModel - INFO - Target distribution: {0: 51, 1: 49}
+2026-02-16 14:48:59,490 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 14:48:59,491 - LoanModel - INFO - Training set: (80, 6), Test set: (20, 6)
+2026-02-16 14:48:59,491 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 14:48:59,495 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 14:48:59,495 - LoanModel - INFO - Training Random Forest...
+2026-02-16 14:48:59,586 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 14:48:59,586 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 14:48:59,645 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 14:48:59,646 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 14:48:59,648 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 14:48:59,648 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 14:48:59,653 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 14:48:59,653 - LoanModel - INFO -   F1-Score: 0.3636
+2026-02-16 14:48:59,653 - LoanModel - INFO -   Accuracy: 0.3000
+2026-02-16 14:48:59,684 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 14:48:59,685 - LoanModel - INFO -   F1-Score: 0.3636
+2026-02-16 14:48:59,685 - LoanModel - INFO -   Accuracy: 0.3000
+2026-02-16 14:48:59,689 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 14:48:59,689 - LoanModel - INFO -   F1-Score: 0.2727
+2026-02-16 14:48:59,689 - LoanModel - INFO -   Accuracy: 0.2000
+2026-02-16 14:48:59,694 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 14:48:59,694 - LoanModel - INFO -   F1-Score: 0.4167
+2026-02-16 14:48:59,694 - LoanModel - INFO -   Accuracy: 0.3000
+2026-02-16 14:48:59,696 - LoanModel - INFO - 
+              Model  Accuracy  Precision  Recall  F1-Score  ROC-AUC
+      Decision Tree       0.3   0.357143     0.5  0.416667    0.215
+Logistic Regression       0.3   0.333333     0.4  0.363636    0.240
+      Random Forest       0.3   0.333333     0.4  0.363636    0.180
+  Gradient Boosting       0.2   0.250000     0.3  0.272727    0.180
+2026-02-16 14:48:59,697 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 14:48:59,697 - LoanModel - INFO - ✓ Dataset loaded from: test_loan_data.csv
+2026-02-16 14:48:59,697 - LoanModel - INFO - Dataset Shape: (100, 8)
+2026-02-16 14:48:59,698 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 14:48:59,698 - LoanModel - INFO - ✓ Dataset loaded from: test_loan_data.csv
+2026-02-16 14:48:59,698 - LoanModel - INFO - Dataset Shape: (100, 8)
+2026-02-16 14:48:59,698 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 14:48:59,698 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 14:48:59,699 - LoanModel - INFO - Target distribution: {0: 59, 1: 41}
+2026-02-16 14:48:59,699 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 14:48:59,699 - LoanModel - INFO - Training set: (80, 6), Test set: (20, 6)
+2026-02-16 14:48:59,699 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 14:48:59,702 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 14:48:59,702 - LoanModel - INFO - Training Random Forest...
+2026-02-16 14:48:59,786 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 14:48:59,786 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 14:48:59,842 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 14:48:59,842 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 14:48:59,845 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 14:58:26,206 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 14:58:26,217 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 14:58:26,217 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 14:58:26,217 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 14:58:26,219 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 14:58:26,224 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 14:58:26,224 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 14:58:26,231 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 14:58:26,231 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 14:58:26,442 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 14:58:26,442 - LoanModel - INFO - Training Random Forest...
+2026-02-16 14:58:29,360 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 14:58:29,360 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:00:56,241 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:00:56,242 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:00:56,901 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:00:56,901 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:00:56,953 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:00:56,953 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:00:56,953 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:00:57,040 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:00:57,040 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:00:57,040 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:00:57,098 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:00:57,098 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:00:57,098 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:00:57,121 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:00:57,121 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:00:57,121 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:00:57,124 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:00:57,124 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:00:57,125 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:00:57,125 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:00:57,125 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-16 15:31:03,434 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:31:03,446 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:31:03,446 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:31:03,446 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:31:03,448 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:31:03,453 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:31:03,454 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:31:03,463 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 15:31:03,463 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 15:31:03,671 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 15:31:03,672 - LoanModel - INFO - Training Random Forest...
+2026-02-16 15:31:06,149 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 15:31:06,149 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:33:26,283 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:33:26,285 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:33:26,899 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:33:26,899 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:33:26,947 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:33:26,948 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:33:26,948 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:33:27,024 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:33:27,024 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:33:27,024 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:33:27,085 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:33:27,085 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:33:27,085 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:33:27,108 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:33:27,108 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:33:27,108 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:33:27,111 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:33:27,111 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:33:27,111 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:33:27,111 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:33:27,111 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-16 15:36:02,926 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:36:02,941 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:36:02,941 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:36:02,941 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:36:02,944 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:36:02,950 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:36:02,950 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:36:02,961 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 15:36:02,961 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 15:36:03,199 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 15:36:03,200 - LoanModel - INFO - Training Random Forest...
+2026-02-16 15:36:07,897 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 15:36:07,897 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:37:20,070 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:37:20,083 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:37:20,083 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:37:20,083 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:37:20,084 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:37:20,091 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:37:20,091 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:38:22,416 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:38:22,430 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:38:22,430 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:38:22,430 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:38:22,431 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:38:22,435 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:38:22,435 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:38:22,447 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 15:38:22,447 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 15:38:22,634 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 15:38:22,635 - LoanModel - INFO - Training Random Forest...
+2026-02-16 15:38:26,290 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 15:38:26,291 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:38:43,636 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:38:43,637 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:38:44,812 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:38:44,812 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:38:44,882 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:38:44,882 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:38:44,882 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:38:45,042 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:38:45,042 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:38:45,042 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:38:45,152 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:38:45,152 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:38:45,152 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:38:45,191 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:38:45,191 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:38:45,191 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:38:45,196 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:38:45,196 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:38:45,196 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:38:45,196 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:38:45,196 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-16 15:40:52,649 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:40:52,651 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:40:53,382 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:40:53,383 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:40:53,428 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:40:53,428 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:40:53,428 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:40:53,533 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:40:53,533 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:40:53,533 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:40:53,599 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:40:53,599 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:40:53,599 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:40:53,627 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:40:53,627 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:40:53,627 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:40:53,633 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:40:53,633 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:40:53,634 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:40:53,634 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:40:53,634 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-16 15:44:04,029 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:44:04,041 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:44:04,041 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:44:04,041 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:44:04,044 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:44:04,048 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:44:04,049 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:44:04,057 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 15:44:04,057 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 15:44:04,237 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 15:44:04,237 - LoanModel - INFO - Training Random Forest...
+2026-02-16 15:44:06,865 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 15:44:06,865 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:46:23,612 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:46:23,613 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:46:24,398 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:46:24,398 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:46:24,433 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:46:24,433 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:46:24,433 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:46:24,529 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:46:24,529 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:46:24,529 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:46:24,587 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:46:24,587 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:46:24,587 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:46:24,611 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:46:24,611 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:46:24,611 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:46:24,614 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:46:24,614 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:46:24,614 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:46:24,614 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:46:24,614 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-16 15:46:52,658 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 15:46:52,670 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 15:46:52,670 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 15:46:52,670 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 15:46:52,672 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 15:46:52,676 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 15:46:52,676 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 15:46:52,684 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 15:46:52,684 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 15:46:52,852 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 15:46:52,853 - LoanModel - INFO - Training Random Forest...
+2026-02-16 15:46:55,217 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 15:46:55,217 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 15:49:16,898 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 15:49:16,899 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 15:49:17,598 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 15:49:17,598 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 15:49:17,653 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 15:49:17,653 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 15:49:17,653 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 15:49:17,740 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 15:49:17,740 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 15:49:17,740 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 15:49:17,797 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 15:49:17,797 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 15:49:17,797 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 15:49:17,831 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 15:49:17,831 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 15:49:17,831 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 15:49:17,834 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 15:49:17,834 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 15:49:17,834 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 15:49:17,835 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 15:49:17,835 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-16 15:49:17,837 - LoanModel - INFO - ✓ Report saved to: loan_model_report.txt
+2026-02-16 15:49:17,837 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-16 16:08:27,988 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 16:08:27,999 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 16:08:27,999 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 16:08:27,999 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 16:08:28,001 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 16:08:28,007 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 16:08:28,007 - LoanModel - INFO - GENERATING VISUALIZATIONS
+2026-02-16 16:08:28,707 - LoanModel - INFO - ✓ Visualizations saved: target_distribution.png, numerical_distributions.png, correlation_matrix.png
+2026-02-16 16:08:28,707 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 16:08:28,712 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 16:08:28,712 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 16:08:28,895 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 16:08:28,895 - LoanModel - INFO - Training Random Forest...
+2026-02-16 16:08:31,392 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 16:08:31,392 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 16:10:45,997 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 16:10:45,998 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 16:10:46,678 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 16:10:46,678 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 16:10:46,731 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 16:10:46,731 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 16:10:46,731 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 16:10:46,837 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 16:10:46,837 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 16:10:46,838 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 16:10:46,967 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 16:10:46,967 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 16:10:46,967 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 16:10:46,996 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 16:10:46,997 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 16:10:46,997 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 16:10:47,001 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 16:10:47,001 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 16:10:47,002 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 16:10:47,002 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 16:10:47,002 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-16 16:10:47,004 - LoanModel - INFO - ✓ Report saved to: loan_model_report.txt
+2026-02-16 16:10:47,004 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-16 16:15:51,174 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-16 16:15:51,186 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-16 16:15:51,186 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-16 16:15:51,186 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-16 16:15:51,188 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-16 16:15:51,192 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-16 16:15:51,192 - LoanModel - INFO - GENERATING VISUALIZATIONS
+2026-02-16 16:15:51,918 - LoanModel - INFO - ✓ Visualizations saved: target_distribution.png, numerical_distributions.png, correlation_matrix.png
+2026-02-16 16:15:51,918 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-16 16:15:51,923 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-16 16:15:51,923 - LoanModel - INFO - Training Logistic Regression...
+2026-02-16 16:15:52,096 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-16 16:15:52,096 - LoanModel - INFO - Training Random Forest...
+2026-02-16 16:15:54,318 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-16 16:15:54,318 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-16 16:18:03,161 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-16 16:18:03,163 - LoanModel - INFO - Training Decision Tree...
+2026-02-16 16:18:03,809 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-16 16:18:03,809 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-16 16:18:03,864 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-16 16:18:03,865 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-16 16:18:03,865 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-16 16:18:03,969 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-16 16:18:03,969 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-16 16:18:03,969 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-16 16:18:04,031 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-16 16:18:04,031 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-16 16:18:04,031 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-16 16:18:04,054 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-16 16:18:04,054 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-16 16:18:04,054 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-16 16:18:04,057 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982255
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.981926
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-16 16:18:04,057 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-16 16:18:04,057 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-16 16:18:04,057 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-16 16:18:04,184 - LoanModel - INFO - ✓ Confusion Matrix saved: confusion_matrix.png
+2026-02-16 16:18:04,184 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-16 16:18:04,186 - LoanModel - INFO - ✓ Report saved to: loan_model_report.txt
+2026-02-16 16:18:04,186 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
+2026-02-18 13:02:35,786 - LoanModel - INFO - STEP 1: LOADING DATASET
+2026-02-18 13:02:35,803 - LoanModel - INFO - ✓ Dataset loaded from: extracted_data/loan_approval.csv
+2026-02-18 13:02:35,803 - LoanModel - INFO - Dataset Shape: (20000, 8)
+2026-02-18 13:02:35,803 - LoanModel - INFO - STEP 2: DATA CLEANING & VALIDATION
+2026-02-18 13:02:35,807 - LoanModel - INFO - Dropped PII columns: ['name']
+2026-02-18 13:02:35,811 - LoanModel - INFO - Target distribution: {0: 11488, 1: 8512}
+2026-02-18 13:02:35,811 - LoanModel - INFO - GENERATING VISUALIZATIONS
+2026-02-18 13:02:36,975 - LoanModel - INFO - ✓ Visualizations saved: target_distribution.png, numerical_distributions.png, correlation_matrix.png
+2026-02-18 13:02:36,975 - LoanModel - INFO - STEP 3: MODEL TRAINING
+2026-02-18 13:02:36,980 - LoanModel - INFO - Training set: (16000, 6), Test set: (4000, 6)
+2026-02-18 13:02:36,980 - LoanModel - INFO - Training Logistic Regression...
+2026-02-18 13:02:37,184 - LoanModel - INFO - ✓ Logistic Regression trained successfully
+2026-02-18 13:02:37,185 - LoanModel - INFO - Training Random Forest...
+2026-02-18 13:02:39,391 - LoanModel - INFO - ✓ Random Forest trained successfully
+2026-02-18 13:02:39,391 - LoanModel - INFO - Training Gradient Boosting...
+2026-02-18 13:04:31,791 - LoanModel - INFO - ✓ Gradient Boosting trained successfully
+2026-02-18 13:04:31,791 - LoanModel - INFO - Training Decision Tree...
+2026-02-18 13:04:32,308 - LoanModel - INFO - ✓ Decision Tree trained successfully
+2026-02-18 13:04:32,308 - LoanModel - INFO - STEP 4: MODEL EVALUATION
+2026-02-18 13:04:32,348 - LoanModel - INFO - 
+Model: Logistic Regression
+2026-02-18 13:04:32,348 - LoanModel - INFO -   F1-Score: 0.9702
+2026-02-18 13:04:32,348 - LoanModel - INFO -   Accuracy: 0.9742
+2026-02-18 13:04:32,559 - LoanModel - INFO - 
+Model: Random Forest
+2026-02-18 13:04:32,559 - LoanModel - INFO -   F1-Score: 0.9562
+2026-02-18 13:04:32,559 - LoanModel - INFO -   Accuracy: 0.9627
+2026-02-18 13:04:32,626 - LoanModel - INFO - 
+Model: Gradient Boosting
+2026-02-18 13:04:32,626 - LoanModel - INFO -   F1-Score: 0.9670
+2026-02-18 13:04:32,626 - LoanModel - INFO -   Accuracy: 0.9715
+2026-02-18 13:04:32,659 - LoanModel - INFO - 
+Model: Decision Tree
+2026-02-18 13:04:32,659 - LoanModel - INFO -   F1-Score: 0.9683
+2026-02-18 13:04:32,659 - LoanModel - INFO -   Accuracy: 0.9725
+2026-02-18 13:04:32,661 - LoanModel - INFO - 
+              Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Logistic Regression   0.97425   0.955037 0.985899  0.970223 0.982254
+      Decision Tree   0.97250   0.949210 0.988249  0.968336 0.979230
+  Gradient Boosting   0.97150   0.953714 0.980611  0.966976 0.982030
+      Random Forest   0.96275   0.956496 0.955934  0.956215 0.981370
+2026-02-18 13:04:32,661 - LoanModel - INFO - Generating ROC-AUC Curve Competition...
+2026-02-18 13:04:33,182 - LoanModel - INFO - ✓ ROC-AUC Curve saved: roc_auc_curve.png
+2026-02-18 13:04:33,182 - LoanModel - INFO - STEP 5: BEST MODEL SELECTION
+2026-02-18 13:04:33,183 - LoanModel - INFO - 🏆 BEST MODEL: Logistic Regression
+2026-02-18 13:04:33,183 - LoanModel - INFO - Performance (F1-Score): 0.9702
+2026-02-18 13:04:33,462 - LoanModel - INFO - ✓ Confusion Matrix saved: confusion_matrix.png
+2026-02-18 13:04:33,462 - LoanModel - INFO - GENERATING COMPREHENSIVE REPORT
+2026-02-18 13:04:33,464 - LoanModel - INFO - ✓ Report saved to: loan_model_report.txt
+2026-02-18 13:04:33,464 - LoanModel - INFO - ✓ ML SYSTEM EXECUTION COMPLETED
